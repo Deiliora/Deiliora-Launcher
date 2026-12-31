@@ -8,7 +8,9 @@ Entras con tu cuenta de [deiliora.com](https://deiliora.com), pulsas **Jugar** y
 
 ## Descarga
 
-**Todavía no hay ninguna versión publicada.** Cuando salga la primera, el instalador estará en el apartado [Releases](https://github.com/Deiliora/Deiliora-Launcher/releases) de esta página.
+**[Descargar la última versión](https://github.com/Deiliora/Deiliora-Launcher/releases/latest)**
+
+Descarga el archivo que termina en `Setup.exe` y ábrelo. Windows puede avisar de «editor desconocido», porque el instalador todavía no lleva firma.
 
 Descárgalo solo desde aquí o desde [deiliora.com](https://deiliora.com).
 
@@ -16,7 +18,7 @@ Descárgalo solo desde aquí o desde [deiliora.com](https://deiliora.com).
 
 - Windows de 64 bits
 - Una cuenta de [deiliora.com](https://deiliora.com)
-- Conexión a internet
+- Unos 3 GB libres en el disco y conexión a internet
 
 El launcher prepara por ti Minecraft 1.19.2, Forge, Java y los mods del servidor.
 
